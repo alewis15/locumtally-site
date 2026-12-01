@@ -187,3 +187,7 @@ pre.template{background:#141517;border:1px solid var(--line);border-radius:14px;
 .dl span{font-weight:400;font-size:14px;color:var(--muted)}
 .dl:hover{border-color:var(--lime)}
 .dl .fmt{display:inline-block;width:max-content;font-size:12px;font-weight:800;letter-spacing:.06em;color:var(--lime-ink);background:var(--lime);border-radius:6px;padding:2px 8px}
+
+/* sample document (timesheet PDF) */
+.paper{max-width:500px;width:100%;margin:0 auto;background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.35),0 0 0 1px rgba(255,255,255,.08)}
+.paper img{width:100%;height:auto;display:block;background:#fff}
