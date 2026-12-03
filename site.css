@@ -191,3 +191,7 @@ pre.template{background:#141517;border:1px solid var(--line);border-radius:14px;
 /* sample document (timesheet PDF) */
 .paper{max-width:500px;width:100%;margin:0 auto;background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.35),0 0 0 1px rgba(255,255,255,.08)}
 .paper img{width:100%;height:auto;display:block;background:#fff}
+/* iPad screenshot, frameless */
+.tablet{width:100%;max-width:520px;margin:0 auto;border-radius:var(--radius);overflow:hidden;background:#F8F6F0;box-shadow:0 30px 60px rgba(0,0,0,.35),0 0 0 1px rgba(255,255,255,.08)}
+.tablet img{width:100%;height:auto;display:block;aspect-ratio:3/4;vertical-align:top}
+.feature .tablet{margin:0 auto}
