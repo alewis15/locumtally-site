@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hourly to Annual Pay Calculator for Locum and CRNA Work | Locum Tally</title>
+<meta name="description" content="Turn an hourly rate into annual, monthly, weekly and per-shift pay, with optional call or stipend pay. A free gross-pay estimate for locum providers and CRNAs, with an optional 2026 self-employment tax set-aside.">
+<link rel="canonical" href="https://locumtally.app/hourly-to-annual-pay-calculator.html">
+<meta name="apple-itunes-app" content="app-id=6818014743">
+<meta name="theme-color" content="#1F2023">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="fonts/inter-var-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="site.css?v=5">
+<link rel="stylesheet" href="tools.css?v=1">
+<link rel="stylesheet" href="pay-calculator.css?v=1">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Locum Tally">
+<meta property="og:title" content="Hourly to Annual Pay Calculator for Locum and CRNA Work | Locum Tally">
+<meta property="og:description" content="Turn an hourly rate into annual, monthly, weekly and per-shift pay, with optional call or stipend pay. A free gross-pay estimate for locum providers and CRNAs, with an optional 2026 self-employment tax set-aside.">
+<meta property="og:url" content="https://locumtally.app/hourly-to-annual-pay-calculator.html">
+<meta property="og:image" content="https://locumtally.app/img/og-locumtally.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Locum Tally: the time clock and invoice app for 1099 locum providers">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Hourly to Annual Pay Calculator for Locum and CRNA Work | Locum Tally">
+<meta name="twitter:description" content="Turn an hourly rate into annual, monthly, weekly and per-shift pay, with optional call or stipend pay. A free gross-pay estimate for locum providers and CRNAs, with an optional 2026 self-employment tax set-aside.">
+<meta name="twitter:image" content="https://locumtally.app/img/og-locumtally.png">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebApplication",
+   "@id": "https://locumtally.app/hourly-to-annual-pay-calculator.html#tool",
+   "name": "Hourly to Annual Pay Calculator for Locum and CRNA Work",
+   "url": "https://locumtally.app/hourly-to-annual-pay-calculator.html",
+   "description": "Converts an hourly rate into gross annual, monthly, weekly and per-shift pay for locum and CRNA schedules, with optional call or stipend pay and an optional 2026 self-employment tax set-aside.",
+   "applicationCategory": "BusinessApplication",
+   "operatingSystem": "Any (runs in your web browser)",
+   "browserRequirements": "Requires JavaScript",
+   "isAccessibleForFree": true,
+   "keywords": "hourly to annual pay calculator, locum pay calculator, crna hourly to annual, locum tenens annual income calculator",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "Locum Tally",
+    "url": "https://locumtally.app/"
+   },
+   "dateModified": "2026-12-02"
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "How do I convert an hourly rate to an annual salary?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Multiply your hourly rate by the hours in a shift, the shifts you work each week, and the weeks you work in a year. At $150 an hour, 10-hour shifts, 4 shifts a week and 46 weeks, that is $150 × 10 × 4 × 46 = $276,000 before any call or stipend pay."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Why not just multiply by 2,080 hours?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "2,080 is 40 hours × 52 weeks, a full-time W-2 year with paid time off built in. Locum and 1099 work usually pays only for the shifts you actually work, so the weeks you take off, travel or wait between contracts shouldn’t count. Enter the weeks you expect to be paid for."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is the result before or after tax?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Before. It is gross pay: the money billed at your hourly rate plus any call or stipend you enter. Switching on the optional set-aside adds a rough self-employment tax estimate (Social Security and Medicare only). It does not include federal or state income tax."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I include call pay or a stipend?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Enter the amount and choose whether it is paid per week worked, per shift or per year. It is added to your hourly pay. If your contract pays call by the hour, with premium rates or guarantees, use the call pay calculator to price each shift."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does this compare W-2 and 1099 pay?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. This calculator annualizes one rate. To find the 1099 rate that matches a W-2 salary, use the 1099 CRNA rate calculator."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://locumtally.app/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Hourly to annual pay calculator",
+     "item": "https://locumtally.app/hourly-to-annual-pay-calculator.html"
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head><body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="index.html"><img src="apple-touch-icon.png" alt="" width="30" height="30">LOCUM <span>TALLY</span></a>
+<nav class="site-nav" aria-label="Main"><a class="opt" href="index.html#features">Features</a><a class="opt" href="index.html#pricing">Pricing</a><a class="opt" href="index.html#tools">Free tools</a><a class="opt" href="index.html#guides">Guides</a><a class="" href="support.html">Support</a><a class="nav-cta" href="https://apps.apple.com/app/apple-store/id6818014743?pt=129455149&ct=tool-pay-calculator-nav&mt=8">Get the app</a></nav>
+</div></header>
+<main id="main" class="tool-page"><div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a> › <a href="index.html#tools">Free tools</a> › <span aria-current="page">Hourly to annual pay calculator</span></nav>
+<div class="intro"><h1>Hourly to annual pay calculator for locum and CRNA work</h1>
+<p class="lead">Turn an hourly rate into annual, monthly, weekly and per-shift pay. It works the way locum schedules do, by shift and by the weeks you actually work, with optional call or stipend pay.</p>
+<p class="privacy-pill">Free · No sign-up · Nothing you type leaves your browser</p></div>
+<div class="calc-grid">
+<form id="pay-form" class="tool" novalidate aria-label="Hourly to annual pay calculator">
+<fieldset><legend>Your hourly work</legend><div class="fgrid two">
+<div class="field"><label for="rate">Hourly rate ($)</label><input id="rate" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" value="150" placeholder="" aria-describedby="rate-err"><span class="ferr" id="rate-err"></span></div>
+<div class="field"><label for="hoursPerShift">Hours per shift</label><input id="hoursPerShift" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" value="10" placeholder="" aria-describedby="hoursPerShift-err"><span class="ferr" id="hoursPerShift-err"></span></div>
+<div class="field"><label for="shiftsPerWeek">Shifts per week</label><input id="shiftsPerWeek" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" value="4" placeholder="" aria-describedby="shiftsPerWeek-hint shiftsPerWeek-err"><small id="shiftsPerWeek-hint">Average over the weeks you work. Use 3.5 for 7 shifts every two weeks.</small><span class="ferr" id="shiftsPerWeek-err"></span></div>
+<div class="field"><label for="weeksWorked">Weeks worked per year</label><input id="weeksWorked" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" value="46" placeholder="" aria-describedby="weeksWorked-hint weeksWorked-err"><small id="weeksWorked-hint">Leave out vacation, travel, CME and gaps between contracts. A full year is 52.</small><span class="ferr" id="weeksWorked-err"></span></div>
+</div></fieldset>
+<fieldset><legend>Call or stipend pay (optional)</legend><div class="pay-extra">
+<div class="field"><label for="extra">Amount ($)</label><input id="extra" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" value="" placeholder="0" aria-describedby="extra-err"><span class="ferr" id="extra-err"></span></div>
+<div class="field"><label for="extraPer">Paid per</label><select id="extraPer" aria-describedby="extraPer-hint"><option value="week" selected>week worked</option><option value="shift">shift</option><option value="year">year (flat)</option></select><small id="extraPer-hint">Examples: a weekly call stipend, a per-shift travel stipend, or an annual bonus.</small></div>
+</div></fieldset>
+<fieldset><legend>Tax set-aside (optional)</legend>
+<label class="check"><input type="checkbox" id="includeTax" aria-describedby="includeTax-hint"> Estimate self-employment tax for 1099 income</label>
+<small class="hint" id="includeTax-hint">Social Security and Medicare only, using 2026 rules. Not income tax.</small>
+<div class="field" id="expenses-wrap" hidden style="margin-top:10px"><label for="expenses">Business expenses ($ a year)</label><input id="expenses" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" value="0" placeholder="0" aria-describedby="expenses-hint expenses-err"><small id="expenses-hint">Deductible costs like malpractice, licensing, CME and travel. See the <a href="locum-tax-deductions-checklist.html">deductions checklist</a>.</small><span class="ferr" id="expenses-err"></span></div>
+</fieldset>
+<div class="btns"><button type="reset" class="tbtn ghost" id="pay-reset">Reset to defaults</button></div>
+</form>
+<section class="result" id="result" aria-labelledby="big-label">
+<p class="eyebrow" id="big-label">Estimated gross pay per year</p>
+<p class="big" id="big">—</p>
+<p class="muted small" id="big-sub"></p>
+<dl id="breakdown"></dl>
+<p class="status" id="pay-status"></p>
+<div class="pay-taxbox" id="tax-box" hidden>
+<h2>Rough self-employment tax set-aside</h2>
+<dl id="tax-dl"></dl>
+<p class="small muted" id="tax-note"></p>
+<p class="small muted">Self-employment tax only. Income tax, the Additional Medicare Tax and other wages are not included.</p>
+</div>
+<p class="small muted" style="margin:14px 0 0">A gross estimate, before taxes, benefits and expenses. Not tax advice.</p>
+<p class="sr-only" id="sr-summary" role="status" aria-live="polite" aria-atomic="true"></p>
+</section>
+</div>
+<noscript><p class="status bad">This calculator needs JavaScript.</p></noscript>
+<aside class="upsell" aria-label="Get Locum Tally"><div><h2>Locum Tally does the tracking for you</h2><p>The iPhone app clocks your shifts, applies each facility’s rates, call pay and rounding, and builds the PDF invoice for you. Free to start.</p></div><div><a class="badge" href="https://apps.apple.com/app/apple-store/id6818014743?pt=129455149&ct=tool-pay-calculator&mt=8" aria-label="Download Locum Tally on the App Store"><img src="img/app-store-badge.svg" alt="Download on the App Store" width="162" height="54"></a></div></aside>
+<div class="content narrow">
+<h2>How the calculator works</h2>
+<p>Locum work is paid by the shift, so the useful question is how many shifts you work in a year, not how many hours a W-2 job would give you. The calculator multiplies four things and then adds any call or stipend pay. It keeps every cent exact and rounds only the numbers you see.</p>
+<ul>
+<li><strong>Gross pay per year</strong> = hourly rate × hours per shift × shifts per week × weeks worked, plus call or stipend pay. A stipend paid per week worked is multiplied by your weeks worked, a per-shift stipend by your total shifts, and a yearly amount is added once.</li>
+<li><strong>Per month</strong> = gross pay ÷ 12.</li>
+<li><strong>Per week</strong> = gross pay ÷ 52, so it is spread across the whole year, including the weeks you don’t work.</li>
+<li><strong>Per week worked</strong> = gross pay ÷ weeks worked.</li>
+<li><strong>Per shift</strong> = gross pay ÷ total shifts (shifts per week × weeks worked). It includes your share of any stipend.</li>
+</ul>
+
+<h2>Worked example</h2>
+<p>A CRNA on a locum contract earns <strong>$150 an hour</strong> for <strong>10-hour shifts</strong>, works <strong>4 shifts a week for 46 weeks</strong>, and gets a <strong>$250 weekly call stipend</strong>. That is 184 shifts and 1,840 hours. Hourly pay is $276,000 and the stipend is $250 × 46 = $11,500, so gross pay is <strong>$287,500 a year</strong>. That is $23,958.33 a month, $5,528.85 a week averaged over 52 weeks, $6,250.00 for each week worked and $1,562.50 a shift.</p>
+<p>Switch on the tax set-aside with $15,000 of business expenses and net profit is $272,500. Self-employment tax applies to 92.35% of that, $251,653.75. Social Security is 12.4% of it, $22,878.00 (the 2026 wage base of $184,500 caps this part). Medicare is 2.9% of it, $7,297.96. Together that is <strong>$30,175.96 a year, or about $2,514.66 a month</strong>, around 11.1% of net profit. You owe income tax on top of that, which this page does not estimate.</p>
+
+<h2>The self-employment tax set-aside</h2>
+<p>If you are paid on a 1099, you owe both halves of Social Security and Medicare. Self-employment tax follows the 2026 Schedule SE:</p>
+<ol>
+<li>Net profit is your gross pay minus business expenses (never below zero).</li>
+<li>Multiply net profit by 92.35%. If the result is under $400, no self-employment tax is owed.</li>
+<li>Social Security is 12.4% of that amount, up to the 2026 wage base of $184,500.</li>
+<li>Medicare is 2.9% of the whole amount.</li>
+</ol>
+<p>The estimate assumes you have no other wages. W-2 pay from another job counts toward the same Social Security wage base and would lower the Social Security part. It also leaves out the 0.9% Additional Medicare Tax that applies at higher incomes, and it does not subtract the deduction for half of self-employment tax, which lowers your income tax. Use it to decide roughly how much to set aside each month, not to file a return. Our <a href="locum-tax-deductions-checklist.html">locum tax deductions checklist</a> covers the expenses that reduce net profit.</p>
+<p>Sources: <a href="https://www.irs.gov/businesses/small-businesses-self-employed/self-employment-tax-social-security-and-medicare-taxes" rel="noopener">IRS, Self-employment tax</a> and the <a href="https://www.irs.gov/forms-pubs/about-schedule-se-form-1040" rel="noopener">IRS Schedule SE instructions</a>.</p>
+
+<h2>What this estimate leaves out</h2>
+<p>It does not include health insurance, retirement, malpractice or other costs of being independent, unpaid gaps between contracts, taxes on your income, or the rules in your contract: call premiums, overtime, guarantees and rounding. It is a quick way to see what a rate is worth over a year. For W-2 against 1099, use the <a href="1099-crna-rate-calculator.html">1099 CRNA rate calculator</a>. To price individual shifts and call, use the <a href="call-pay-calculator.html">call pay calculator</a>.</p>
+<h2 id="faq">Frequently asked questions</h2>
+<div class="faq"><details><summary>How do I convert an hourly rate to an annual salary?</summary><div><p>Multiply your hourly rate by the hours in a shift, the shifts you work each week, and the weeks you work in a year. At $150 an hour, 10-hour shifts, 4 shifts a week and 46 weeks, that is $150 × 10 × 4 × 46 = $276,000 before any call or stipend pay.</p></div></details><details><summary>Why not just multiply by 2,080 hours?</summary><div><p>2,080 is 40 hours × 52 weeks, a full-time W-2 year with paid time off built in. Locum and 1099 work usually pays only for the shifts you actually work, so the weeks you take off, travel or wait between contracts shouldn’t count. Enter the weeks you expect to be paid for.</p></div></details><details><summary>Is the result before or after tax?</summary><div><p>Before. It is gross pay: the money billed at your hourly rate plus any call or stipend you enter. Switching on the optional set-aside adds a rough self-employment tax estimate (Social Security and Medicare only). It does not include federal or state income tax.</p></div></details><details><summary>How do I include call pay or a stipend?</summary><div><p>Enter the amount and choose whether it is paid per week worked, per shift or per year. It is added to your hourly pay. If your contract pays call by the hour, with premium rates or guarantees, use the call pay calculator to price each shift.</p></div></details><details><summary>Does this compare W-2 and 1099 pay?</summary><div><p>No. This calculator annualizes one rate. To find the 1099 rate that matches a W-2 salary, use the 1099 CRNA rate calculator.</p></div></details></div>
+<h2>More free tools</h2>
+<div class="related"><a href="1099-crna-rate-calculator.html">1099 CRNA rate calculator<span>W-2 salary vs. 1099 hourly, with self-employment tax and time off</span></a><a href="call-pay-calculator.html">Call pay calculator<span>Shifts, premium hours, guarantees and call stipends</span></a><a href="locum-invoice-generator.html">Locum invoice generator<span>Fill in your shifts, download a PDF invoice</span></a></div>
+<h2>Guides</h2>
+<div class="related"><a href="locum-tax-deductions-checklist.html">Locum tax deductions checklist<span>2026 1099 locum deductions, with IRS sources and a printable PDF</span></a><a href="locum-timesheet-template.html">Locum timesheet template<span>Free hours-only PDF, Excel and CSV, with a filled example</span></a><a href="1099-crna-time-tracking.html">1099 CRNA time tracking<span>Hours, call, premium time and rounding, explained</span></a><a href="how-to-invoice-as-a-1099-crna.html">How to invoice as a 1099 CRNA<span>Facility billing, a worked example, and timesheets vs invoices</span></a></div>
+<aside class="inline-cta" aria-label="Get Locum Tally"><div><h3>Track the hours behind the estimate</h3>
+<p>Locum Tally, built by a working anesthesia provider, clocks your shifts and turns them into invoices in a few taps. No account, no tracking.</p></div>
+<div><a class="badge" href="https://apps.apple.com/app/apple-store/id6818014743?pt=129455149&ct=tool-pay-calculator-end&mt=8" aria-label="Download Locum Tally on the App Store"><img src="img/app-store-badge.svg" alt="Download on the App Store" width="162" height="54"></a></div></aside>
+<p class="disclaimer">This tool and guide are general information for US-based independent contractors, current as of December 2, 2026. Results are estimates, not tax, legal or accounting advice. Your contract, your facility’s billing office and a qualified tax professional are the final word. Never enter patient information.</p>
+</div>
+</div></main>
+<footer class="site-footer"><div class="wrap">
+<div class="about"><a class="brand" href="index.html"><img src="apple-touch-icon.png" alt="" width="30" height="30">LOCUM <span>TALLY</span></a>
+<p style="margin-top:12px">iPhone time clock, invoices and timesheets for 1099 locum providers and independent contractors.</p>
+<p>Locum Tally is a record-keeping tool. It isn't tax, legal or accounting advice. Never enter patient information.</p>
+<p>© 2026 Locum Tally · <a href="support.html">Contact support</a></p></div>
+<div><h2>Free tools</h2><ul><li><a href="locum-invoice-generator.html">Locum invoice generator</a></li><li><a href="1099-invoice-template.html">1099 invoice template</a></li><li><a href="1099-crna-rate-calculator.html">1099 CRNA rate calculator</a></li><li><a href="call-pay-calculator.html">Call pay calculator</a></li></ul></div>
+<div><h2>Guides</h2><ul><li><a href="locum-invoice-template.html">Locum invoice template</a></li><li><a href="locum-timesheet-template.html">Locum timesheet template</a></li><li><a href="1099-crna-time-tracking.html">1099 CRNA time tracking</a></li><li><a href="how-to-invoice-as-a-1099-contractor.html">How to invoice as a 1099 contractor</a></li><li><a href="how-to-invoice-as-a-1099-crna.html">How to invoice as a 1099 CRNA</a></li><li><a href="locum-tax-deductions-checklist.html">Locum tax deductions checklist</a></li></ul></div>
+<div><h2>App</h2><ul><li><a href="https://apps.apple.com/app/apple-store/id6818014743?pt=129455149&ct=footer&mt=8">App Store</a></li><li><a href="support.html">Support</a></li><li><a href="privacy.html">Privacy Policy</a></li><li><a href="terms.html">Terms of Use</a></li></ul></div>
+</div></footer>
+<script src="js/pay-math.js?v=1" defer></script><script src="js/pay-calculator.js?v=1" defer></script>
+</body>
+</html>
