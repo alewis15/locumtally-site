@@ -1,0 +1,26 @@
+"SAMPLE ONLY — demo data for Jordan Reyes, CRNA, Mercy Hospital. Not a real person or facility."
+Provider name,Jordan Reyes
+Credential / title,CRNA
+Email or phone,jordan.reyes@example.com
+Facility,Mercy Hospital
+Period start,2026-11-15
+Period end,2026-11-28
+Prepared date,2026-11-30
+Time zone,Eastern Time
+
+Date,Type,Time in,Time out,Break (min),Notes,Hours
+2026-11-16,Shift,7:00 AM,5:30 PM,30,,10.00
+2026-11-17,Shift,7:00 AM,5:30 PM,30,,10.00
+2026-11-18,Shift,6:45 AM,3:15 PM,30,,8.00
+2026-11-19,On call,9:40 PM,11:55 PM,,On-call window 5:00 PM – 7:00 AM +1,2.25
+2026-11-20,Shift,7:00 AM,7:00 PM,45,,11.25
+2026-11-23,Shift,7:00 AM,5:30 PM,30,,10.00
+2026-11-24,Shift,7:00 PM,7:30 AM,30,Overnight,12.00
+2026-11-26,Shift,6:30 AM,2:45 PM,15,,8.00
+2026-11-27,On call,10:15 AM,1:45 PM,,On-call window 7:00 AM – 7:00 AM +1,3.50
+2026-11-28,On call,2:10 AM,3:40 AM,,"Second call-in, same window as Fri Nov 27",1.50
+2026-11-28,Shift,7:00 AM,3:30 PM,30,,8.00
+
+Week of 2026-11-15 hours,41.50
+Week of 2026-11-22 hours,43.00
+Total hours,84.50
