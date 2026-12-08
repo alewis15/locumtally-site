@@ -195,3 +195,9 @@ pre.template{background:#141517;border:1px solid var(--line);border-radius:14px;
 .tablet{width:100%;max-width:520px;margin:0 auto;border-radius:var(--radius);overflow:hidden;background:#F8F6F0;box-shadow:0 30px 60px rgba(0,0,0,.35),0 0 0 1px rgba(255,255,255,.08)}
 .tablet img{width:100%;height:auto;display:block;aspect-ratio:3/4;vertical-align:top}
 .feature .tablet{margin:0 auto}
+/* two-up cards, fact list (provider landing page) */
+.grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.facts{padding-left:20px;color:var(--soft)}
+.facts li{margin:10px 0}
+.facts strong{color:var(--text)}
+@media (max-width:900px){.grid2{grid-template-columns:1fr}}
