@@ -1,0 +1,16 @@
+/* Hours-only timesheet builder */
+.ts-rows .rhead,.ts-rows .row{grid-template-columns:148px 110px 110px 96px 120px minmax(0,1fr) 72px 44px}
+.ts-rows .row .c-notes{grid-column:auto}
+.print-sheet{display:none}
+@media (max-width:760px){
+ .ts-rows .row{grid-template-columns:1fr 1fr}
+ .ts-rows .row .c-notes{grid-column:1/-1}
+}
+@media print{
+ body{background:#fff;color:#111}
+ .site-header,.site-footer,.upsell,.content,.privacy-pill,.btns,.tool,.result,.crumbs,.intro,noscript{display:none!important}
+ .print-sheet{display:block;padding:24px;color:#111}
+ .print-sheet table{width:100%;border-collapse:collapse;min-width:0}
+ .print-sheet th,.print-sheet td{border:1px solid #ccc;padding:6px 8px;color:#111;background:#fff}
+ .print-sheet h1{font-size:22px}
+}
