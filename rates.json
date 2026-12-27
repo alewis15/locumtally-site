@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "updated": "2026-12-27",
+  "source": "https://www.irs.gov/tax-professionals/standard-mileage-rates",
+  "rates": [
+    { "effectiveFrom": "2025-01-01", "effectiveThrough": "2025-12-31", "thousandthsPerMile": 700 },
+    { "effectiveFrom": "2026-01-01", "effectiveThrough": "2026-06-30", "thousandthsPerMile": 725 },
+    { "effectiveFrom": "2026-07-01", "effectiveThrough": "2026-12-31", "thousandthsPerMile": 760 }
+  ]
+}
