@@ -202,3 +202,29 @@ pre.template{background:#141517;border:1px solid var(--line);border-radius:14px;
 .facts li{margin:10px 0}
 .facts strong{color:var(--text)}
 @media (max-width:900px){.grid2{grid-template-columns:1fr}}
+
+/* Locum Tally 1.2.0 features */
+.hero-new{margin:18px 0 0}
+.hero-new a{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:var(--bg2);border-radius:12px;padding:10px 14px;font-size:15px;font-weight:600;text-decoration:none;line-height:1.4}
+.hero-new a:hover{border-color:var(--lime)}
+.release{--text:#2B2D31;--soft:#44464B;--muted:#5F6167;--line:#E7E3D8;background:#FAF8F2;color:#2B2D31}
+.release .eyebrow{color:#335C17}
+.release .lead{color:#44464B}
+.release-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.release-card{display:flex;flex-direction:column;background:#fff;border:1px solid #E7E3D8;border-radius:var(--radius);padding:28px;min-width:0}
+.release-card h3{font-size:24px;letter-spacing:-.015em;margin-bottom:12px}
+.release-card>p{color:#44464B}
+.release-card .release-label{display:inline-block;align-self:flex-start;background:#2B2D31;color:#B0F53D;border-radius:999px;padding:4px 12px;font-size:13px;font-weight:700;margin-bottom:18px;letter-spacing:.02em}
+.release-card ul{list-style:none;padding:0;margin:4px 0 24px;flex:1}
+.release-card li{position:relative;padding:7px 0 7px 24px;color:#44464B;font-size:16px}
+.release-card li:before{content:"";position:absolute;left:0;top:16px;width:8px;height:8px;border-radius:50%;background:#B0F53D;box-shadow:0 0 0 1px #335C17}
+.release-card strong{color:#2B2D31}
+.release-link{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:auto;padding:11px 16px;border:1px solid #D8D4C7;border-radius:12px;background:#FAF8F2;color:#2B2D31;font-size:15px;font-weight:700;text-decoration:none}
+.release-link:hover{background:#B0F53D;border-color:#B0F53D;color:#2B2D31}
+.release a:focus-visible{outline-color:#2B2D31}
+.release-foot{display:flex;align-items:center;justify-content:space-between;gap:24px;margin-top:20px;padding:24px 28px;background:#2B2D31;color:#FAF8F2;border-radius:var(--radius)}
+.release-foot p{margin:0;max-width:48em}
+.release-foot .btn{flex:none;background:#B0F53D;color:#2B2D31}
+@media(max-width:900px){.release-grid{grid-template-columns:1fr}.release-foot{flex-direction:column;align-items:flex-start}}
+@media(max-width:560px){.release-card{padding:22px 20px}.release-card h3{font-size:22px}.release-foot{padding:22px 20px}}
+.release h2,.release h3,.hero h1{text-wrap:balance}
