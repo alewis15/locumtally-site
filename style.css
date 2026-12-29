@@ -17,6 +17,10 @@ h1{font-size:30px;line-height:1.2;margin:.2em 0 .4em}
 h2{font-size:20px;line-height:1.3;margin:1.8em 0 .5em;padding-left:10px;border-left:4px solid var(--lime)}
 h3{font-size:17px;margin:0 0 4px}
 .muted{color:var(--muted);font-size:15px}
+.app-store-cta{margin:18px 0 8px}
+.badge{display:inline-block;line-height:0;border-radius:10px}
+.badge img{height:54px;width:auto;display:block}
+@media (max-width:560px){.badge img{height:50px}}
 .hero{background:var(--ink);color:#fff;border-radius:18px;padding:28px 22px;margin-bottom:8px}
 .hero h1{color:#fff;font-size:34px}
 .hero p{color:#E8E9EC;margin:.4em 0}
