@@ -180,3 +180,64 @@ describe('site chrome', () => {
     await page.close();
   });
 });
+
+describe('App Store conversion', () => {
+  it('shows the pricing App Store badge on desktop and mobile', async () => {
+    const page = await browser.newPage();
+    await page.setViewport({ width: 1280, height: 900 });
+    await ready(page, '/');
+    const desktop = await page.$eval('#pricing a.badge', (el) => ({
+      href: el.href,
+      location: el.getAttribute('data-link-location'),
+      visible: !!(el.offsetWidth && el.offsetHeight)
+    }));
+    assert.match(desktop.href, /pt=129455149/);
+    assert.match(desktop.href, /ct=pricing/);
+    assert.equal(desktop.location, 'pricing');
+    assert.equal(desktop.visible, true);
+    await page.setViewport({ width: 390, height: 844 });
+    await ready(page, '/#pricing');
+    const mobileVisible = await page.$eval('#pricing a.badge', (el) => !!(el.offsetWidth && el.offsetHeight));
+    assert.equal(mobileVisible, true);
+    await page.close();
+  });
+
+  it('shows the support App Store badge on desktop and mobile', async () => {
+    const page = await browser.newPage();
+    await page.setViewport({ width: 1280, height: 900 });
+    await ready(page, '/support.html');
+    const desktop = await page.$eval('a.badge[data-link-location="support"]', (el) => ({
+      href: el.href,
+      visible: !!(el.offsetWidth && el.offsetHeight)
+    }));
+    assert.match(desktop.href, /pt=129455149/);
+    assert.match(desktop.href, /ct=support/);
+    assert.equal(desktop.visible, true);
+    await page.setViewport({ width: 390, height: 844 });
+    await ready(page, '/support.html');
+    const mobileVisible = await page.$eval('a.badge[data-link-location="support"]', (el) => !!(el.offsetWidth && el.offsetHeight));
+    assert.equal(mobileVisible, true);
+    await page.close();
+  });
+
+  it('records app_store_click with beacon transport and keeps the link navigable', async () => {
+    const page = await browser.newPage();
+    await ready(page, '/');
+    const result = await page.evaluate(() => {
+      const link = document.querySelector('#pricing a.badge');
+      const event = new MouseEvent('click', { bubbles: true, cancelable: true, view: window });
+      link.dispatchEvent(event);
+      const tracked = (window.dataLayer || []).map((entry) => Array.from(entry)).find((entry) => entry[0] === 'event' && entry[1] === 'app_store_click');
+      return {
+        defaultPrevented: event.defaultPrevented,
+        tracked
+      };
+    });
+    assert.equal(result.defaultPrevented, false);
+    assert.ok(result.tracked, 'missing app_store_click event');
+    assert.equal(result.tracked[2].link_location, 'pricing');
+    assert.equal(result.tracked[2].page_path, '/');
+    assert.equal(result.tracked[2].transport_type, 'beacon');
+    await page.close();
+  });
+});
